@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emergency Service Directory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Bangladesh Logo" class="logo" />
+      <div class="brand">
+        <span>Emergency</span><br />
+        <span>Service</span>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <span id="heartCount" class="badge badge-light"><span class="num">0</span> <span aria-hidden="true">❤️</span></span>
+      <span id="coinCount"  class="badge badge-light"><span class="num">100</span> <span aria-hidden="true">🪙</span></span>
+      <span id="copyCount"  class="badge badge-green"><span class="num">0</span> Copy</span>
+    </div>
+  </nav>
+
+  <!-- Hero / Banner -->
+  <header class="hero">
+    <img src="logo-dark.png" alt="Government Logo" class="hero-logo" />
+    <h1 class="hero-title">Emergency Service Directory</h1>
+    <p class="hero-sub">
+      Government Emergency Services at Your Fingertip - A Project by Government of the People's Republic of Bangladesh
+    </p>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Cards Grid -->
+    <section class="cards" aria-label="Emergency services">
+      <!-- 1 -->
+      <article class="card" data-service="National Emergency Number" data-number="999">
+        <div class="card-head">
+          <img src="emergency.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">National Emergency Number</h3>
+        <p class="sub">National Emergency</p>
+        <div class="number">999</div>
+        <span class="tag">All</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="card" data-service="Police Helpline Number" data-number="999">
+        <div class="card-head">
+          <img src="police.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">Police Helpline Number</h3>
+        <p class="sub">Police</p>
+        <div class="number">999</div>
+        <span class="tag">Police</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="card" data-service="Fire Service Number" data-number="999">
+        <div class="card-head">
+          <img src="fire-service.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">Fire Service Number</h3>
+        <p class="sub">Fire Service</p>
+        <div class="number">999</div>
+        <span class="tag">Fire</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="card" data-service="Ambulance Service" data-number="1994-999999">
+        <div class="card-head">
+          <img src="ambulance.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">Ambulance Service</h3>
+        <p class="sub">Ambulance</p>
+        <div class="number">1994-999999</div>
+        <span class="tag">Health</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="card" data-service="Women &amp; Child Helpline" data-number="109">
+        <div class="card-head">
+          <img src="emergency.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">Women &amp; Child Helpline</h3>
+        <p class="sub">Women &amp; Child Helpline</p>
+        <div class="number">109</div>
+        <span class="tag">Help</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="card" data-service="Anti-Corruption Helpline" data-number="106">
+        <div class="card-head">
+          <img src="emergency.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">Anti-Corruption Helpline</h3>
+        <p class="sub">Anti-Corruption</p>
+        <div class="number">106</div>
+        <span class="tag">Govt.</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="card" data-service="Electricity Helpline" data-number="16216">
+        <div class="card-head">
+          <img src="emergency.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">Electricity Helpline</h3>
+        <p class="sub">Electricity Outage</p>
+        <div class="number">16216</div>
+        <span class="tag">Electricity</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+
+      <!-- 8 -->
+
+
+      <!-- 9 -->
+      <article class="card" data-service="Bangladesh Railway Helpline" data-number="163">
+        <div class="card-head">
+          <img src="Bangladesh-Railway.png" alt="" class="icon" />
+          <button class="heart-btn" aria-label="Add to favourites">♡</button>
+        </div>
+        <h3 class="title">Bangladesh Railway Helpline</h3>
+        <p class="sub">Bangladesh Railway</p>
+        <div class="number">163</div>
+        <span class="tag">Travel</span>
+        <div class="actions">
+          <button class="btn btn-light copy-btn">📋 Copy</button>
+          <button class="btn btn-call call-btn">📞 Call</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- History -->
+    <aside class="history">
+      <div class="history-top">
+        <h3 class="history-title">🕒 Call history</h3>
+        <button id="clearHistory" class="btn btn-green">Clear</button>
+      </div>
+      <ul id="historyList" class="history-list" aria-live="polite"></ul>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
